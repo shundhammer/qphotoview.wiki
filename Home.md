@@ -17,14 +17,13 @@ another image viewer?).
 
 # Screen shot
 
-<img src="https://www.gitorious.org/qphotoview/qphotoview/raw/3caae84e2b56c0088e3ff204a54a29f26839c7dd:doc/qphotoview-screenshot.png">
+https://github.com/shundhammer/qphotoview/blob/master/doc/qphotoview-screenshot.png
 
+![QPhotoView screen shot](https://github.com/shundhammer/qphotoview/blob/master/doc/qphotoview-screenshot.png)
 
 # Design documentation
 
-<http://gitorious.org/qphotoview/qphotoview/blobs/master/doc/design/qphotoview-design.odp>
-
-(OpenOffice presentation)
+[OpenOffice presentation](http://gitorious.org/qphotoview/qphotoview/blobs/master/doc/design/qphotoview-design.odp)
 
 
 # License
